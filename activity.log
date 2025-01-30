@@ -830,3 +830,4 @@
 2025-10-13 19:17:09 update docs with examples
 2025-10-16 02:31:08 add fallback
 2025-05-03 11:32:24 update build script
+2025-01-30 11:25:31 improve logging format
